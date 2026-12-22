@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>NetworkReset</AssemblyName>
+    <RootNamespace>NetworkReset</RootNamespace>
+    <Version>1.0.0</Version>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Product>Network Reset</Product>
+    <Description>Runs the standard Windows network repairs safely, with plain explanations.</Description>
+  </PropertyGroup>
+  <Import Project="..\shared\Utility.props" />
+</Project>

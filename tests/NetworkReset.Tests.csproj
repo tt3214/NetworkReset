@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    Dependency-free test runner for Network Reset. Compiles the app's Core and Sys
+    source files directly (no UI), so no test framework packages are needed.
+      Unit tests:              dotnet run -c Release
+      Also live check:      dotnet run -c Release (then pass "live" with two leading dashes)
+  -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>NetworkReset.Tests</RootNamespace>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\source\Core\*.cs" Link="Core\%(Filename)%(Extension)" />
+    <Compile Include="..\source\Sys\*.cs" Link="Sys\%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>
